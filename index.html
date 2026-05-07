@@ -1,9 +1,10 @@
 <!-- index.html -->
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Voyago | Travel Planner</title>
 
   <!-- Google Font -->
@@ -11,11 +12,12 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
   <!-- CSS -->
-  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
 
   <!-- ================= NAVBAR ================= -->
@@ -24,16 +26,15 @@
       <div class="logo">Voyago</div>
 
       <ul class="nav-links">
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Destinations</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Contact</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <!-- ================= HERO SECTION ================= -->
-  <section class="hero">
+  <section class="hero" id="home">
     <div class="overlay"></div>
 
     <div class="hero-content">
@@ -42,49 +43,13 @@
         Discover beautiful destinations and create unforgettable travel memories.
       </p>
 
-      <button class="hero-btn">Explore Now</button>
+      <a href="destinations.html" class="hero-btn" style="text-decoration:none; display:inline-block;">Explore Now</a>
 
       <!-- Search Box -->
       <div class="search-box">
         <input type="text" placeholder="Search Destination">
         <button><i class="fa-solid fa-magnifying-glass"></i></button>
       </div>
-    </div>
-  </section>
-
-  <!-- ================= DESTINATIONS ================= -->
-  <section class="destinations">
-    <div class="section-title">
-      <h2>Popular Destinations</h2>
-      <p>Explore the world's most loved travel places.</p>
-    </div>
-
-    <div class="destination-grid">
-
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?q=80&w=1200&auto=format&fit=crop" alt="">
-        <div class="card-content">
-          <h3>Bali</h3>
-          <p>Tropical paradise with stunning beaches.</p>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?q=80&w=1200&auto=format&fit=crop" alt="">
-        <div class="card-content">
-          <h3>Paris</h3>
-          <p>Experience romance and iconic landmarks.</p>
-        </div>
-      </div>
-
-      <div class="card">
-        <img src="https://images.unsplash.com/photo-1526481280695-3c4691f8f0d1?q=80&w=1200&auto=format&fit=crop" alt="">
-        <div class="card-content">
-          <h3>Maldives</h3>
-          <p>Luxury resorts and crystal-clear waters.</p>
-        </div>
-      </div>
-
     </div>
   </section>
 
@@ -119,7 +84,7 @@
   </section>
 
   <!-- ================= FOOTER ================= -->
-  <footer>
+  <footer id="contact">
     <div class="footer-content">
 
       <h2>Voyago</h2>
@@ -136,4 +101,5 @@
   </footer>
 
 </body>
+
 </html>
